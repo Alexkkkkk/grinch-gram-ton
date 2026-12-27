@@ -38,7 +38,7 @@ python-dotenv==1.2.4
 defusedxml==0.7.1
 openai==1.109.1
 email-validator==2.4.0
-apscheduler==3.11.3
+apscheduler==3.11.4
 psutil==7.2.2
 Flask-Limiter>=4.1.1
 pydantic>=2.13.4
